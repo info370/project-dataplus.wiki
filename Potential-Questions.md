@@ -1,9 +1,8 @@
 Welcome to the project-dataplus wiki!
 
 Potential Data Science Questions (Need 3 questions with accompanying paragraph):
-* 
-* 
-* 
+
+
 
 Questions should answer some of the following:
 * Goals: What are you trying to use data science to do? What decision are you informing?
