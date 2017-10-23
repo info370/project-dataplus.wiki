@@ -27,8 +27,5 @@ We assume that colleges, private or public, take a strong consideration on how t
 
 2. Q: How realistic is the matching percentage on Netflix?
 
-We want to use data science to observe if the match ratings on Netflix are actually realistically designed such that they provide tv shows and movies that the user would enjoy watching based on their previously liked tv shows and movies. We know that netflix has a matching system but we are assuming that every new TV show or movie shown on your home screen under each genre as well as under “Suggestions for You” has been chosen based on your previously watched TV show or movie. We will try to contact Netflix and ask them if they would be willing to share their algorithm for educational purposes. We would also survey users asking if they found suggested tv shows and movies to be things they would like to watch.
+We want to use data science to observe if the match ratings on Netflix are actually realistically designed such that they provide tv shows and movies that the user would enjoy watching based on their previously liked tv shows and movies. We know that Netflix has a matching system but we are assuming that every new TV show or movie shown on your home screen under each genre as well as under “Suggestions for You” has been chosen based on your previously watched TV show or movie. We will try to contact Netflix and ask them if they would be willing to share their algorithm for educational purposes. We would also survey users asking if they found suggested tv shows and movies to be things they would like to watch.
 
-Goals: What are you trying to use data science to do? What decision are you informing?
-Prior Knowledge: What do you know or assume beforehand? Why?
-Social Relationship: How may you interact with other stakeholders when conducting your analysis?
