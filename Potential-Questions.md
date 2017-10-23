@@ -29,3 +29,6 @@ Goals: What are you trying to use data science to do? What decision are you info
 Prior Knowledge: What do you know or assume beforehand? Why?
 Social Relationship: How may you interact with other stakeholders when conducting your analysis?
 
+
+3. Q: Do restaurants in affluent areas get better reviews and rating?
+The goal in this search is to find if the socio-economic of the area affect restaurant's reviews. In lower-class communities, restaurant owners often do not have the budget to improve their store's appearance for better experience. For food review sites such as Yelp and TripAdvisor, they have the location of the business, type of business, and average ratings which can be used to analyze. The outcome of these results will allow us to understand if the socio-economic of the area does affect the ratings of restaurants. 
