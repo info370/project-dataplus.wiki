@@ -20,3 +20,12 @@ Possible Question(s):
 We are hoping to utilize College Scorecard Data to analyze various factors colleges consider when accepting students to colleges. There are many factors such as household income, student relative location, student demographics, standardized exam score, and etc. If we were to take a holistic view of all or some colleges on their yearly admission demographics, we would be able to find out their admission trends and students demographics they are considering when accepting students to their campus. For example, do prestigious schools weigh a student's SAT/ACT scores more than their background (household income)? Or does a school take any substantial effort to increase the admission POC students or diversity their campus? We can learn the admission trends, share, and provide insight to students as a means to supplement their college application/exploration.        
 We assume that colleges, private or public, take a strong consideration on how they spend their budget annually. With that in mind, their expenses on things such as student resources, class sizes, buildings renovation, may reflect on their revenue. Therefore, colleges may choose to accept students who are more likely to bring in revenue (either via tuition or donation in future years) than stronger applicants of a lower income family.    
 
+
+2. Q: How realistic is the matching percentage on Netflix?
+
+We want to use data science to observe if the match ratings on Netflix are actually realistically designed such that they provide tv shows and movies that the user would enjoy watching based on their previously liked tv shows and movies. We know that netflix has a matching system but we are assuming that every new TV show or movie shown on your home screen under each genre as well as under “Suggestions for You” has been chosen based on your previously watched TV show or movie. We will try to contact Netflix and ask them if they would be willing to share their algorithm for educational purposes. We would also survey users asking if they found suggested tv shows and movies to be things they would like to watch.
+
+Goals: What are you trying to use data science to do? What decision are you informing?
+Prior Knowledge: What do you know or assume beforehand? Why?
+Social Relationship: How may you interact with other stakeholders when conducting your analysis?
+
