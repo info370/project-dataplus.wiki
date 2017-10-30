@@ -30,7 +30,7 @@
 # Pilot Study Results
 
 **Q1: College Scores**
-
+- This database has over 1000 different subsections within it so at first we struggled in properly incorporating r code with the API to obtain the right data set. After combing through to look for relevant data categories we learnt that the available student income information was for financial aids students only. Knowing that, we looked through the data to learn that schools classified as graduate degrees and as certificate degrees didn't have any information pertaining to the income of its students.
 
 **Q2: Restaurant** 
 
