@@ -1,6 +1,7 @@
 #Pilot Study Plans
 
 Q1. College Scores: To what extent does household income impact the decision for colleges to accept a student to the campus?
+* Prior to starting the pilot study, we searched for a database that would contain information both on 
 
 
 Q2. Do restaurants in affluent areas get better reviews and rating?
