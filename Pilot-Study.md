@@ -1,7 +1,7 @@
 #Pilot Study Plans
 
 1. To what extent does household income impact the decision for colleges to accept a student to the campus?
-
+Our plan for the pilot study of finding information on 
 
 
 2. Do restaurants in affluent areas get better reviews and rating?
