@@ -1,8 +1,6 @@
-[Project Description](https://github.com/info370/project-dataplus/wiki/3-Project-Proposal#project-description)
-
-[Technical Description](https://github.com/info370/project-dataplus/wiki/3-Project-Proposal#technical-description)
-
-[Logistics](https://github.com/info370/project-dataplus/wiki/3-Project-Proposal#logistics)
+Table of Contents: [Project Description](https://github.com/info370/project-dataplus/wiki/3-Project-Proposal#project-description) 
+| [Technical Description](https://github.com/info370/project-dataplus/wiki/3-Project-Proposal#technical-description) |
+ [Logistics](https://github.com/info370/project-dataplus/wiki/3-Project-Proposal#logistics)
 
 ***
 
