@@ -21,13 +21,3 @@ We will be conducting our own metrics to define the restaurant’s ratings based
 
 
 ## Logistics
-
-Risk(s):
-* Uneven reviews sample size from Yelp GraphQL:
-  * There is a high chance that we will encounter restaurants that have a large amount of reviews while others may have such a small amount of reviews. For example, a 4.5 rated restaurant with over 100 reviews is a more accurate representation of the restaurant quality than a 4.7 rated restaurant with only 5 reviews. To help balance the uneven distribution of the reviews, instead of using average rating as the main indicator of quality, we would split all associated reviews of each restaurant into rating buckets (1-5 star) and the bucket with the highest amount would be the main indicator of the restaurants. Essentially, we would consider mode as a better data computation than median. In addition, to help validate the credibility of review, we will be considering the number of reviews in comparison to the number of ratings. For example, ratings with higher number of reviews should weigh more than the ones with less.
-* Non Yelp-associated restaurant may be missing from the Yelp GraphQL:
-  * It is a possibility that there are restaurants within Seattle area that are not associated with Yelp, meaning they do not have a presence on Yelp platform or choose to be on a different rating and review platform. This may be an issue such as that affluent restaurants may have a lot more presence on the internet, hence, the directory of restaurants in affluent areas may be more accurate than those who are not in the affluent areas. To take that into consideration, we will be looking at various platforms that may have a bigger directory than Yelp, for example, Google Maps. We can use Google Maps API has a benchmark and see whether there is a higher number of restaurants to complete the Seattle restaurant list.   
-
-* Include a plan with at least 4 steps, and indicate your internal deadlines for each of those steps.
-* Define the division of responsibility between group members.
-* Identify 1-3 "risks" to your project and how you plan to mitigate them. That is, what things do you think might turn out to be more difficult than planned? And how will you mitigate these risks?
