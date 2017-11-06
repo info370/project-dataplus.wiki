@@ -47,10 +47,10 @@ We will be conducting our own metrics to define the restaurant’s ratings based
 
 3. Create Shiny App Skeleton (Complete by end of **Week 8 - 11/26/2017**)
 
-**Header**
-* Dynamic Content
-  * Possible drop-down menus
-  * Possible notification system
+* Header
+  * Dynamic Content
+    * Possible drop-down menus
+    * Possible notification system
 * SideBar
   * Create inputs within the side 
 * Body
