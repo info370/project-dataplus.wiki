@@ -23,10 +23,12 @@ We will be conducting our own metrics to define the restaurant’s ratings based
 ## Logistics
 
 1. Gather Data (Complete By the end of **Week 6 - 11/12/2017**)
+
 **Demographics data:**
 * Download household income data from data.seattle.gov
 * Filtered data to only neighborhood within Seattle (not by county)
 * Clean and format the data in R using Data Cleaning Techniques
+
 **Restaurant data:**
 * Yelp
 * * Using Yelp graph QL obtain needed data on
@@ -38,11 +40,13 @@ We will be conducting our own metrics to define the restaurant’s ratings based
 * * Benchmark the list with Yelp directories and add restaurant to directory as necessary
 
 2. Analyze Data ( Complete by end of **week 7 - 11/19/2017**)
+
 * Mutate data set within R 
 * Look for correlating trends through plotting
 * Fit dataset into our own metrics
 
 3. Create Shiny App Skeleton (Complete by end of **Week 8 - 11/26/2017**)
+
 **Header**
 * Dynamic Content
 * * Possible drop-down menus
@@ -53,6 +57,7 @@ We will be conducting our own metrics to define the restaurant’s ratings based
 * * Adding Dynamic plots to show trends
 
 4. Apply Data into Shiny App appropriately & Finish presentation (Complete by end of **Week 9 - 12/03/2017**)
+
 * Check to see if the plots match the ones from step 2. 
 * Finish PPT
 * Allot proper amount of speaking time during presentation to each team member
