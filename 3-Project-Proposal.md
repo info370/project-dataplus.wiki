@@ -23,19 +23,19 @@ We will be conducting our own metrics to define the restaurant’s ratings based
 ## Logistics
 
 1. Gather Data (Complete By the end of **Week 6 - 11/12/2017**)
-*  Demographics data:
-* * Download household income data from data.seattle.gov
-* * Filtered data to only neighborhood within Seattle (not by county)
+**Demographics data:**
+* Download household income data from data.seattle.gov
+* Filtered data to only neighborhood within Seattle (not by county)
+* Clean and format the data in R using Data Cleaning Techniques
+**Restaurant data:**
+* Yelp
+* * Using Yelp graph QL obtain needed data on
+* * Define the scope of data (fields) 
+* * Filtered data to only Restaurants within Seattle (not by county)
 * * Clean and format the data in R using Data Cleaning Techniques
-* Restaurant data:
-* * Yelp
-* * * Using Yelp graph QL obtain needed data on
-* * * Define the scope of data (fields) 
-* * * Filtered data to only Restaurants within Seattle (not by county)
-* * * Clean and format the data in R using Data Cleaning Techniques
-* * Google Maps API
-* * * Using Google Maps API, gather a list of all restaurants that would be considered in Seattle areas
-* * * Benchmark the list with Yelp directories and add restaurant to directory as necessary
+* Google Maps API
+* * Using Google Maps API, gather a list of all restaurants that would be considered in Seattle areas
+* * Benchmark the list with Yelp directories and add restaurant to directory as necessary
 
 2. Analyze Data ( Complete by end of **week 7 - 11/19/2017**)
 * Mutate data set within R 
@@ -43,14 +43,14 @@ We will be conducting our own metrics to define the restaurant’s ratings based
 * Fit dataset into our own metrics
 
 3. Create Shiny App Skeleton (Complete by end of **Week 8 - 11/26/2017**)
-* Header
-* * Dynamic Content
-* * * Possible drop-down menus
-* * * Possible notification system
-* * SideBar
-* * * Create inputs within the side 
-* * Body
-* * * Adding Dynamic plots to show trends
+**Header**
+* Dynamic Content
+* * Possible drop-down menus
+* * Possible notification system
+* SideBar
+* * Create inputs within the side 
+* Body
+* * Adding Dynamic plots to show trends
 
 4. Apply Data into Shiny App appropriately & Finish presentation (Complete by end of **Week 9 - 12/03/2017**)
 * Check to see if the plots match the ones from step 2. 
@@ -58,8 +58,8 @@ We will be conducting our own metrics to define the restaurant’s ratings based
 * Allot proper amount of speaking time during presentation to each team member
 
 **Risk(s):**
-* Uneven reviews sample size from Yelp GraphQL:
+1. Uneven reviews sample size from Yelp GraphQL:
 > There is a high chance that we will encounter restaurants that have a large amount of reviews while others may have such a small amount of reviews. For example, a 4.5 rated restaurant with over 100 reviews is a more accurate representation of the restaurant quality than a 4.7 rated restaurant with only 5 reviews. To help balance the uneven distribution of the reviews, instead of using average rating as the main indicator of quality, we would split all associated reviews of each restaurant into rating buckets (1-5 star) and the bucket with the highest amount would be the main indicator of the restaurants. Essentially, we would consider mode as a better data computation than the median. In addition, to help validate the credibility of review, we will be considering the number of reviews in comparison to the number of ratings. For example, ratings with the higher number of reviews should weigh more than the ones with less.
 
-* Non Yelp-associated restaurant may be missing from the Yelp GraphQL:
+2. Non Yelp-associated restaurant may be missing from the Yelp GraphQL:
 > It is a possibility that there are restaurants within Seattle area that are not associated with Yelp, meaning they do not have a presence on Yelp platform or choose to be on a different rating and review platform. This may be an issue such as that affluent restaurants may have a lot more presence on the internet, hence, the directory of restaurants in affluent areas may be more accurate than those who are not in the affluent areas. To take that into consideration, we will be looking at various platforms that may have a bigger directory than Yelp, for example, Google Maps. We can use Google Maps API has a benchmark and see whether there is a higher number of restaurants to complete the Seattle restaurant list.  
