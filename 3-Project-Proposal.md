@@ -56,11 +56,13 @@ We will be conducting our own metrics to define the restaurant’s ratings based
 * Body
   * Adding Dynamic plots to show trends
 
-4. Apply Data into Shiny App appropriately & Finish presentation (Complete by end of **Week 9 - 12/03/2017**)
+4. Apply Data into Shiny App appropriately & Finish presentation (Complete by end of **Week 9 - 12/03/2017**)_Everyone_
 
 * Check to see if the plots match the ones from step 2. 
 * Finish PPT
 * Allot proper amount of speaking time during presentation to each team member
+
+
 
 **Risk(s):**
 1. Uneven reviews sample size from Yelp GraphQL:
