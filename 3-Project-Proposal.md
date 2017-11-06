@@ -31,13 +31,13 @@ We will be conducting our own metrics to define the restaurant’s ratings based
 
 **Restaurant data:**
 * Yelp
-* * Using Yelp graph QL obtain needed data on
-* * Define the scope of data (fields) 
-* * Filtered data to only Restaurants within Seattle (not by county)
-* * Clean and format the data in R using Data Cleaning Techniques
+  * Using Yelp graph QL obtain needed data on
+  * Define the scope of data (fields) 
+  * Filtered data to only Restaurants within Seattle (not by county)
+  * Clean and format the data in R using Data Cleaning Techniques
 * Google Maps API
-* * Using Google Maps API, gather a list of all restaurants that would be considered in Seattle areas
-* * Benchmark the list with Yelp directories and add restaurant to directory as necessary
+  * Using Google Maps API, gather a list of all restaurants that would be considered in Seattle areas
+  * Benchmark the list with Yelp directories and add restaurant to directory as necessary
 
 2. Analyze Data ( Complete by end of **week 7 - 11/19/2017**)
 
@@ -49,12 +49,12 @@ We will be conducting our own metrics to define the restaurant’s ratings based
 
 **Header**
 * Dynamic Content
-* * Possible drop-down menus
-* * Possible notification system
+  * Possible drop-down menus
+  * Possible notification system
 * SideBar
-* * Create inputs within the side 
+  * Create inputs within the side 
 * Body
-* * Adding Dynamic plots to show trends
+  * Adding Dynamic plots to show trends
 
 4. Apply Data into Shiny App appropriately & Finish presentation (Complete by end of **Week 9 - 12/03/2017**)
 
