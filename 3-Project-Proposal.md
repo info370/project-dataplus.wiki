@@ -22,7 +22,7 @@ We will be conducting our own metrics to define the restaurant’s ratings based
 
 ## Logistics
 
-1. Gather Data (Complete By the end of **Week 6 - 11/12/2017**)
+1. Gather Data (Complete By the end of **Week 6 - 11/12/2017**) _Sopheak & Sohrab_
 
 **Demographics data:**
 * Download household income data from data.seattle.gov
@@ -39,13 +39,13 @@ We will be conducting our own metrics to define the restaurant’s ratings based
   * Using Google Maps API, gather a list of all restaurants that would be considered in Seattle areas
   * Benchmark the list with Yelp directories and add restaurant to directory as necessary
 
-2. Analyze Data ( Complete by end of **week 7 - 11/19/2017**)
+2. Analyze Data ( Complete by end of **week 7 - 11/19/2017**) _Benny & Eugenia_
 
 * Mutate data set within R 
 * Look for correlating trends through plotting
 * Fit dataset into our own metrics
 
-3. Create Shiny App Skeleton (Complete by end of **Week 8 - 11/26/2017**)
+3. Create Shiny App Skeleton (Complete by end of **Week 8 - 11/26/2017**) _Cee_
 
 * Header
   * Dynamic Content
