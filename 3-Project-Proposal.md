@@ -31,7 +31,7 @@ We will be conducting our own metrics to define the restaurant’s ratings based
 
 **Restaurant data:**
 * Yelp
- * Using Yelp graph QL obtain needed data on
+* * Using Yelp graph QL obtain needed data on
 * * Define the scope of data (fields) 
 * * Filtered data to only Restaurants within Seattle (not by county)
 * * Clean and format the data in R using Data Cleaning Techniques
