@@ -18,3 +18,18 @@
 To an extent, we agree that our former research question does not have a true definite decision context. Reading this feedback, we realized that question we're answering isn't exactly for a specific stakeholder (it can either be a business owner or restaurant goer). Therefore, we are re-evaluating our question to answer to one stakeholder to fully explore the impact we have. We also admit that our hypothesis regarding the impact of affluence on restaurant review and rating may not be correct. We take that feedback into consideration as well. The exploration of this project should give us a more concrete evidence pertaining to the impact of affluence.
 
 _Proposed Integration:_ We are enhancing our question to only focus on Yelp users to help them evaluating reviews on a more holistic scale. Our goal is to promote awareness that Yelp users may make evaluate a restaurant quality without considering other environmental factors, such as the demographics of the restaurant it is located. We choose to only focus on Yelp since many others implicitly mentioned that Yelp is a more popular rating and reviews platform for restaurants. We are suggesting to create a supplemental scale to Yelp reviews and ratings in order to evaluate a restaurant quality at a more weighed scale. Using this scale, we should be able to have a different rating for each restaurant. We are considering having the score in a format similar to the feedback above, which is “this area was on average rated 0.5 stars lower than it should have been due to its area”. We believe this would help Yelp users compare and contrast the differing score and make a decision in that context. INSERT NEW QUESTION HERE?
+
+**2. API/Metrics Implementation:**
+
+> "Under the Google Maps API bullet point what do you mean by “benchmark” and to which “directory” are you referring to?"
+
+> "I’m not convinced that sorting by mode as opposed to median adjusts for variances in the number of reviews. If a restaurant has one five-star review, that data is not nearly as accurate as if another restaurant has one hundred five-star reviews."
+
+> "How will you take into account the number of reviews for the restaurants as well?"
+
+> "Accounting for exterior influence as well? For example, affluent areas might have access to better quality ingredients and may have more money to invest in better ingredients than those in more rural areas who are just trying to get by."
+
+> "How are you going to account for the population of the area? For example, these affluent areas might also have higher density in population and therefore have more reviews and better ratings."
+
+> "I don't know if using Google Maps' API to search for restaurants would help. There is the possibility that they would hold more restaurants than Yelp, but it might be that they miss the same restaurants that Yelp fails to have."
+
