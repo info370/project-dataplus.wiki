@@ -35,4 +35,15 @@ One of the risks that we mentioned concerns the restaurants that are not associa
 
 > "How are you going to account for the population of the area? For example, these affluent areas might also have higher density in population and therefore have more reviews and better ratings."
 
+**3. Out of the Scope of the Project:**
+
+> "I agree with your likely issues of using the restaurant's locations and mapping that to a specific socio-economic zone. You might try narrowing your scope to a few of the same restaurants that appear in multiple "zones" and comparing those. That would really show the correlation and possible causation of the data."
+
+> "Another risk you might consider is that reviews tend to capture extreme reactions. As in, people who have extraordinarily good or bad experiences tend to leave reviews but those who have “standard” or “average” experiences tend not to."
+
+> "How will areas that have been historically low income but are now being gentrified be defined."
+
+> "Are you comparing price range and review primarily in addition to location?"
+
+While all of these are valid points, they are out of scope for the problem we are trying to answer. For the first point, not every restaurant has a chain which would eliminate too many from the database and also change our question to focus only on major chain restaurants. For the second point, we don’t know of any data that supports that assumption though we understand it is a possibility. However, since there is no data to confirm, we are ignoring this as a factor. We will also be using our metrics which consist of number of ratings, level of ratings and number of reviews. That should assist in eliminating that issue. To address the issue of recently gentrified areas, we are using data that goes back only up to one year in order to have the most recent data. For the last point, we are not worried about the price range as it is also out of scope for our project and if incorporated would lead to a much more time intensive project.
 
