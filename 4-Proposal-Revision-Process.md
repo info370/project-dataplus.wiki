@@ -69,6 +69,7 @@ _Proposed Integrations:_ With the feedback that we obtained, we decided to stick
 **Proposal Review process (reflection):** 
 
 _Opposite perspective:_ While reading through all the feedback, part of the process of how we decided is becoming a devil’s advocate by trying to falsify or find ways to justify our claims that we have made. 
-Specific: We go deep into specific questions with detailed proof, as we realized our initial proposal was not very clear and specific, which leads to some confusion to our readers. With more proof and evidence in our proposal revision, we’ll be able to justify our project more.  
+
+_Specific:_ We go deep into specific questions with detailed proof, as we realized our initial proposal was not very clear and specific, which leads to some confusion to our readers. With more proof and evidence in our proposal revision, we’ll be able to justify our project more.  
 
 _Evaluation_: We started to brainstorm more ideas, solutions, and stakeholders, as we realized we should have a broad range of topics and stakeholders first. And then we narrowed them down into specific audiences, rather than going straight into one narrow view at the beginning. Through the evaluation, we were also able to back and reevaluate our risks. We began to raise more questions, especially those that are relevant to our stakeholders. From doing so, our discussion revolving around approaches to answering them as well as whether or not they should be a part of our project. This made us rethink what the exact problem we are solving down to the specific details of the type of data we are using.
