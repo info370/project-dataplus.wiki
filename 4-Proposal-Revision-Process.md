@@ -23,6 +23,10 @@ _Proposed Integration:_ We are enhancing our question to only focus on Yelp user
 
 > "Under the Google Maps API bullet point what do you mean by “benchmark” and to which “directory” are you referring to?"
 
+> "I don't know if using Google Maps' API to search for restaurants would help. There is the possibility that they would hold more restaurants than Yelp, but it might be that they miss the same restaurants that Yelp fails to have."
+
+One of the risks that we mentioned concerns the restaurants that are not associated with Yelp, which means those restaurants will not be on Yelp API or directory. A way to mitigate is to cross-references the list of restaurants from Yelp API with the list from Google Maps API (this is referring to the act of benchmarking). At this current state, we do not know the sources would have a fuller directory of all restaurants in greater Seattle area nor do we know whether Google Maps API provide a better list than Yelp API. However, by doing so will answer the uncertainty that we have.
+
 > "I’m not convinced that sorting by mode as opposed to median adjusts for variances in the number of reviews. If a restaurant has one five-star review, that data is not nearly as accurate as if another restaurant has one hundred five-star reviews."
 
 > "How will you take into account the number of reviews for the restaurants as well?"
@@ -31,5 +35,4 @@ _Proposed Integration:_ We are enhancing our question to only focus on Yelp user
 
 > "How are you going to account for the population of the area? For example, these affluent areas might also have higher density in population and therefore have more reviews and better ratings."
 
-> "I don't know if using Google Maps' API to search for restaurants would help. There is the possibility that they would hold more restaurants than Yelp, but it might be that they miss the same restaurants that Yelp fails to have."
 
