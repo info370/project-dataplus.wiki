@@ -2,6 +2,19 @@
 
 **Decision Context:**
 > "Make a definitive question to answer. You have a lot of questions but no decision context (literally a question asking "Should I do this or that?"). Without this you're not really finding an answer you're just looking at data and for this project we need to be finding an answer."
+
 > "Yelp is definitely a more, if not the most, popular food rating sites. However, since your question is fundamentally about food ratings across economic division it might be worthwhile to consider the user demographics of Yelp (I don’t know if it’s diverse or not). Alternatively, you might use data from a few other sites to get a broader mix of review."
 
 > "I agree with your likely issues of using the restaurant's locations and mapping that to a specific socio-economic zone. You might try narrowing your scope to a few of the same restaurants that appear in multiple "zones" and comparing those. That would really show the correlation and possible causation of the data."
+
+> "How it is framed currently it sounds like the following sentence is what you are getting at: "I love food, I rely heavily on Yelp for making my decisions on where to eat/what Yelp rating to give myself, so I whether I give my usual ratings or give harsher/more lenient ratings". I wonder if there isn't a more interesting decision maker 'neath the current setup."
+
+> "What if a chain restaurant(i.e. McDonald's ) is located in both affluent and non-affluent areas and receive similar ratings?"
+
+> "Could you provide a more specific effect that this research could have in society? You mentioned that you will be informing the yelp users that there is a bias in these ratings and they should be more careful making their decisions, but how will you be informing them? Will you be throwing in this research at them in email? Or have an extension in yelp on the side as a warning sign?"
+
+> "I believe you need to find a way to quantify the effects of affluence on restaurant reviews: give people a specific number (ex: this area was on average rated 0.5 stars lower than it should have been due to its area) and I think you'll have a much larger impact on their decision on where to eat."
+
+To an extent, we agree that our former research question does not have a true definite decision context. Reading this feedback, we realized that question we're answering isn't exactly for a specific stakeholder (it can either be a business owner or restaurant goer). Therefore, we are re-evaluating our question to answer to one stakeholder to fully explore the impact we have. We also admit that our hypothesis regarding the impact of affluence on restaurant review and rating may not be correct. We take that feedback into consideration as well. The exploration of this project should give us a more concrete evidence pertaining to the impact of affluence.
+
+_Proposed Integration:_ We are enhancing our question to only focus on Yelp users to help them evaluating reviews on a more holistic scale. Our goal is to promote awareness that Yelp users may make evaluate a restaurant quality without considering other environmental factors, such as the demographics of the restaurant it is located. We choose to only focus on Yelp since many others implicitly mentioned that Yelp is a more popular rating and reviews platform for restaurants. We are suggesting to create a supplemental scale to Yelp reviews and ratings in order to evaluate a restaurant quality at a more weighed scale. Using this scale, we should be able to have a different rating for each restaurant. We are considering having the score in a format similar to the feedback above, which is “this area was on average rated 0.5 stars lower than it should have been due to its area”. We believe this would help Yelp users compare and contrast the differing score and make a decision in that context. INSERT NEW QUESTION HERE?
