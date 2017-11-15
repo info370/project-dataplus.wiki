@@ -27,19 +27,19 @@ In terms of challenge, the challenge of this project includes obtaining census d
 ## Logistics
 
 1. Gather Data (Complete By the end of Week 6 - 11/12/2017) Sopheak & Sohrab
-* Demographics data:
-  * Download household income data from data.seattle.gov
-  * Filtered data to only neighborhood within Seattle  using Census Tract instead of Zip Code(not by county)
-  * Clean and format the data in R using Data Cleaning Techniques
-* Restaurant data:
-  * Yelp
-    * Using Yelp graph QL obtain needed data on
-    * Define the scope of data (fields) 
-    * Filtered data to only Restaurants within Seattle (not by county)
+  * Demographics data:
+    * Download household income data from data.seattle.gov
+    * Filtered data to only neighborhood within Seattle  using Census Tract instead of Zip Code(not by county)
     * Clean and format the data in R using Data Cleaning Techniques
-  * Google Maps API
-    * Using Google Maps API, gather a list of all restaurants that would be considered in Seattle areas
-    * Benchmark the list with Yelp directories and add restaurant to directory as necessary
+  * Restaurant data:
+    * Yelp
+      * Using Yelp graph QL obtain needed data on
+      * Define the scope of data (fields) 
+      * Filtered data to only Restaurants within Seattle (not by county)
+      * Clean and format the data in R using Data Cleaning Techniques
+    * Google Maps API
+      * Using Google Maps API, gather a list of all restaurants that would be considered in Seattle areas
+      * Benchmark the list with Yelp directories and add restaurant to directory as necessary
 2. Analyze Data & Create Shiny App Skeleton (Complete by end of week 7 - 11/19/2017)  Benny & Eugenia & Cee
   * Clean one poor area subset and one affluent area subset first to pilot our analysis
   * Mutate data set within R 
