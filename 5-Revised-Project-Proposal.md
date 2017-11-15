@@ -1,5 +1,7 @@
 # Updated Project Proposal
 
+
+
 ## Project Description
 
 In 2011, a Harvard student, Michael Luca, did a [economic research study](http://www.hbs.edu/faculty/Pages/item.aspx?num=41233) on the impact of online consumer reviews, especially reviews from Yelp.com, on restaurant demand. Luca analyzed reviews from Yelp.com along with restaurant data from the Washington State Department of Revenue. In his findings, Luca noted a causation that our group found shockingly interesting. He mention, “a one-star increase in Yelp rating leads to a 5-9 percent increase in revenue”. This shows an apparent correlation between Yelp online reviews and consumer demand. In addition, Luca went on to state that, “[this] effect is driven by independent restaurants; rating do not affect restaurants with chain affiliation”. His second findings demonstrates a strong impact of Yelp reviews on small business owners. With this, it led us to ask ourselves, are the public aware of an unintentional bias that Yelp has put among consumers and restaurants? Our group is interested in exploring the underlying social impact of Yelp reviews on restaurants in Seattle. By further validating Yelp’s social impact, we would be able yield other demographics factors, such as median household income in various Seattle neighborhoods, crime rate, and etc., to uncover the causation within these correlations done by Michael Luca. With the social impact of Yelp restaurant reviews, how can the Seattle OED correct the public bias of restaurants in Seattle neighborhoods?    
