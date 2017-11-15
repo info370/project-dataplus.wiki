@@ -25,3 +25,54 @@ The final project will be a Shiny app. Since Shiny is a web application framewor
 In terms of challenge, the challenge of this project includes obtaining census data of the socio-economic of communities. There are many ways to define socio-economics so we will be using the median household income as a starting indicator. This leads to our last challenge, which is that using the restaurant’s location and knowing which communities the restaurant is a part of. Although we already defined the borders, using the exact location with its latitude and longitude to determine its appropriate neighborhood will be difficult.
 
 ## Logistics
+
+1. Gather Data (Complete By the end of Week 6 - 11/12/2017) Sopheak & Sohrab
+* Demographics data:
+  * Download household income data from data.seattle.gov
+  * Filtered data to only neighborhood within Seattle  using Census Tract instead of Zip Code(not by county)
+  * Clean and format the data in R using Data Cleaning Techniques
+* Restaurant data:
+  * Yelp
+    * Using Yelp graph QL obtain needed data on
+    * Define the scope of data (fields) 
+    * Filtered data to only Restaurants within Seattle (not by county)
+    * Clean and format the data in R using Data Cleaning Techniques
+  * Google Maps API
+    * Using Google Maps API, gather a list of all restaurants that would be considered in Seattle areas
+    * Benchmark the list with Yelp directories and add restaurant to directory as necessary
+2. Analyze Data & Create Shiny App Skeleton (Complete by end of week 7 - 11/19/2017)  Benny & Eugenia & Cee
+  * Clean one poor area subset and one affluent area subset first to pilot our analysis
+  * Mutate data set within R 
+  * Look for correlating trends through plotting
+  * Fit data set into our own metrics
+  * Make a Basic version of each:
+    * Header
+    * SideBar 
+    * Body
+3. Complete Shiny App Skeleton & Apply Data into Shiny App appropriately (Complete by end of week 8 - 11/26/2017) Everyone
+  * Update the following with data:
+    * Header
+      * Dynamic Content
+      * Possible drop down menus
+      * Possible notification system
+    * SideBar
+      * Create inputs within the side 
+    * Body
+      * Adding Dynamic plots to show trends
+4. Finish presentation & Add Final touches on Shiny App (Complete by end of week 9 - 12/03/2017) Everyone
+   * Check to see if the plots match the ones from step 2. 
+   * Finish PPT
+   * Allot proper amount of speaking time during presentation to each team member
+
+
+
+Risk(s):
+
+**Correlation doesn’t Necessarily mean Causation:**
+   * Any potential correlation that we find with the affluence of a neighborhood and with the yelp reviews left on the restaurant doesn’t guarantee that it is a causation. To mediate this, we will be looking at the crime rates of neighbourhoods using the Seattle Census Tract to see if they have an impact on the ratings and to see if they correlate with the median income of a neighbourhood. If the crime rate correlates with the median income of a neighbourhood but not with the ratings of a restaurant, we can more confidently state that the affluence of a neighbourhood impacts the yelp reviews left on the restaurant.
+ 
+**Uneven reviews sample size from Yelp GraphQL:**
+  * There is a high chance that we will encounter restaurants that have a large amount of reviews while others may have such a small amount of reviews. For example, a 4.5 rated restaurant with over 100 reviews is a more accurate representation of the restaurant quality than a 4.7 rated restaurant with only 5 reviews. To help balance the uneven distribution of the reviews, instead of using average rating as the main indicator of quality, we would split all associated reviews of each restaurant into rating buckets (1-5 star) and the bucket with the highest amount would be the main indicator of the restaurants. Essentially, we would consider mode as a better data computation than median. In addition, to help validate the credibility of review, we will be considering the number of reviews in comparison to the number of ratings. For example, ratings with higher number of reviews should weigh more than the ones with less.
+
+**Non Yelp-associated restaurant may be missing from the Yelp GraphQL:**
+  * It is a possibility that there are restaurants within Seattle area that are not associated with Yelp, meaning they do not have a presence on Yelp platform or choose to be on a different rating and review platform. This may be an issue such as that affluent restaurants may have a lot more presence on the internet, hence, the directory of restaurants in affluent areas may be more accurate than those who are not in the affluent areas. To take that into consideration, we will be looking at various platforms that may have a bigger directory than Yelp, for example, Google Maps. We can use Google Maps API has a benchmark and see whether there is a higher number of restaurants to complete the Seattle restaurant list. 
