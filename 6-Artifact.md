@@ -1,4 +1,6 @@
 # Artifact
+Decision context: based on the income analysis, including: 3 factors, how are these factors impact restaurant's ratings and review.
+
 The target audience for the artifact will be the decision makers in your decision context. They should be able to interpret and engage with your artifact to help them make more informed decisions. The challenge to making an effective artifact, much like making an effective visual, is about ensuring expressiveness and effectiveness by balancing what detail to show. Your target audience should know just enough to be more confident they are making a decision that better optimizes what they want. They may be confused or misled by excessive detail or make incorrect conclusions with insufficient detail. Finding the appropriate balance is dependent on your decision context and target audience.
 
 # Technical Description
