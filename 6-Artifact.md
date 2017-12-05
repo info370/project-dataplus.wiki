@@ -10,3 +10,7 @@ The target audience for the technical description is other data scientists who w
 -the challenge to visually interpret. this model is 5D. you can't at any given time see all the dimensions. potentially analysis
 -for each rating, theres a bunch of income in between so it won't come out clean. to do this, 
 -decision context: based on the income analysis, including: 3 factors, how are these factors impact restaurant's ratings and review.
+
+
+-histogram for review count instead to get a better picture
+-number of res/rating from the pred variables (med hh i, income/c, gini)
