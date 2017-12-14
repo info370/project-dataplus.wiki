@@ -1,3 +1,7 @@
+# Artifact
+
+Click [here](https://info370.github.io/project-dataplus/) for our final artifact.
+
 # Technical Description
 
 Using the data we gathered from yelp and U.S. census data, we had to tweak the original data we used and expand our restaurant scope search in Seattle. 
